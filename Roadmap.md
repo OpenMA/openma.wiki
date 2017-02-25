@@ -99,7 +99,7 @@ Any contribution is welcomed to help in the development of each milestone!
 **Code name**: _Let's introduce raw data processing_
 
   - New 'processing' module
-    - Trim/cut/resize operation on trial.
+    - Trim/cut/resize operations on trial.
     - Reorientation of a trial (e.g modify the vertical axis)
     - Butterworth filter on TimeSequence objects
     - GCV filter on TimeSequence objects
